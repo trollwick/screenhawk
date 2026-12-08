@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "screenhawk",
+  "displayName": "Screenhawk",
+  "version": "0.1.0",
+  "description": "Build well-designed pages and sites from Screenhawk's templates, as code.",
+  "author": {
+    "name": "Trollwick AS",
+    "email": "support@screenhawk.dev",
+    "url": "https://screenhawk.dev"
+  },
+  "homepage": "https://screenhawk.dev",
+  "repository": "https://github.com/trollwick/screenhawk",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "web-design",
+    "landing-page",
+    "templates",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://screenhawk.dev/privacy",
+  "termsOfServiceUrl": "https://screenhawk.dev/terms",
+  "documentationUrl": "https://screenhawk.dev/setup"
+}

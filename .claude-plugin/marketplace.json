@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "screenhawk",
+  "description": "Screenhawk skill and MCP: well-designed pages and sites from our templates.",
+  "owner": { "name": "Trollwick AS", "email": "support@screenhawk.dev" },
+  "plugins": [
+    {
+      "name": "screenhawk",
+      "source": "./",
+      "description": "Build well-designed pages and sites from Screenhawk's templates, as code.",
+      "version": "0.1.0",
+      "homepage": "https://screenhawk.dev",
+      "repository": "https://github.com/trollwick/screenhawk",
+      "license": "MIT",
+      "category": "design"
+    }
+  ]
+}
