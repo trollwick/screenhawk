@@ -1,0 +1,33 @@
+{
+  "name": "screenhawk",
+  "version": "0.1.0",
+  "description": "Build well-designed pages and sites from Screenhawk's templates, as code.",
+  "author": {
+    "name": "Trollwick AS",
+    "email": "support@screenhawk.dev",
+    "url": "https://screenhawk.dev"
+  },
+  "homepage": "https://screenhawk.dev",
+  "repository": "https://github.com/trollwick/screenhawk",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Screenhawk",
+    "shortDescription": "Well-designed pages from our templates, as code",
+    "developerName": "Trollwick AS",
+    "category": "Coding",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://screenhawk.dev",
+    "defaultPrompt": [
+      "Build a landing page for my product with Screenhawk.",
+      "Add a pricing section and a footer to this page with Screenhawk."
+    ],
+    "privacyPolicyURL": "https://screenhawk.dev/privacy",
+    "termsOfServiceURL": "https://screenhawk.dev/terms",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
