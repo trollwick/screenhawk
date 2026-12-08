@@ -1,0 +1,10 @@
+{
+  "name": "screenhawk",
+  "version": "0.1.0",
+  "description": "Build well-designed pages and sites from Screenhawk's templates, as code.",
+  "mcpServers": {
+    "screenhawk": {
+      "httpUrl": "https://screenhawk.dev/mcp"
+    }
+  }
+}
