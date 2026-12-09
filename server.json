@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.screenhawk/screenhawk",
+  "title": "Screenhawk",
+  "description": "Templates as code, so your agent's pages don't look the same",
+  "version": "0.1.0",
+  "websiteUrl": "https://screenhawk.dev",
+  "repository": {
+    "url": "https://github.com/trollwick/screenhawk",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://screenhawk.dev/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://screenhawk.dev/mcp"
+    }
+  ]
+}
