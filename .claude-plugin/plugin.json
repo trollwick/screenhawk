@@ -3,7 +3,7 @@
   "name": "screenhawk",
   "displayName": "Screenhawk",
   "version": "0.1.0",
-  "description": "Build well-designed pages and sites from Screenhawk's templates, as code.",
+  "description": "Templates as code, so your agent's pages don't look the same",
   "author": {
     "name": "Trollwick AS",
     "email": "support@screenhawk.dev",
@@ -23,5 +23,6 @@
   "icon": "./assets/icon.png",
   "privacyPolicyUrl": "https://screenhawk.dev/privacy",
   "termsOfServiceUrl": "https://screenhawk.dev/terms",
-  "documentationUrl": "https://screenhawk.dev/setup"
+  "documentationUrl": "https://screenhawk.dev/setup",
+  "logo": "./assets/icon.png"
 }
