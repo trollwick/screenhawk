@@ -20,9 +20,8 @@
     "templates",
     "mcp"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://screenhawk.dev/privacy",
   "termsOfServiceUrl": "https://screenhawk.dev/terms",
-  "documentationUrl": "https://screenhawk.dev/setup",
-  "logo": "./assets/icon.png"
+  "documentationUrl": "https://screenhawk.dev/setup"
 }
