@@ -16,7 +16,7 @@ Claude Code:
 
 Codex: `codex plugin marketplace add trollwick/screenhawk`, then `codex plugin add screenhawk@screenhawk`.
 
-Gemini CLI (MCP only): `gemini extensions install https://github.com/trollwick/screenhawk`.
+Antigravity CLI: `agy plugin install https://github.com/trollwick/screenhawk`.
 
 The skill alone, for a client that already has the MCP (any client that reads `SKILL.md` folders):
 `npx skills add https://github.com/trollwick/screenhawk --skill screenhawk`.
@@ -29,7 +29,9 @@ https://screenhawk.dev/pricing.
 ## What is here
 
 - `skills/screenhawk/` the skill (`SKILL.md`, `references/connect.md`, `agents/openai.yaml` for Codex).
-- `.mcp.json` the MCP for Claude Code and Codex plugin installs; `gemini-extension.json` for Gemini CLI.
-- `.claude-plugin/` (plugin and marketplace manifests), `.codex-plugin/` (plugin manifest) and `.agents/plugins/` (Codex marketplace).
+- `.mcp.json` the MCP for Claude Code and Codex plugin installs; `mcp_config.json` for Antigravity CLI;
+  `gemini-extension.json` for older Gemini CLI installs.
+- `.claude-plugin/` (plugin and marketplace manifests), `.codex-plugin/` (plugin manifest), `.agents/plugins/` (Codex
+  marketplace), `.cursor-plugin/` (Grok Build) and `.antigravity-plugin/` (Antigravity CLI).
 
 No manifest holds a token: each client signs in over OAuth on first use.
