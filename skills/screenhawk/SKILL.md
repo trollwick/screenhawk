@@ -36,8 +36,11 @@ Decide four things before the first call:
 
 ## 2. Search, and look at the previews
 
-`search_templates` with `query` written in the words such a page would contain (its sections and its subject, e.g.
-"invoice dashboard with sidebar, metric cards, cash-flow chart, recent invoices table"), plus `pageType` and `kind`.
+`search_templates` with `query` that starts with what the product is, in the words its customers would use, then the
+page's sections (e.g. "invoicing software for small businesses: dashboard with sidebar, metric cards, cash-flow chart,
+recent invoices table"), plus `pageType` and `kind`. With a page type set, the product words rank the hits: every page
+of a type has much the same sections, so section names count for nothing there and other words only in sections count
+less.
 Keep `previews` on (the default): the reply carries up to 4 small images, and choosing by eye is the point of the
 search. Ask for 5 to 8 hits.
 
