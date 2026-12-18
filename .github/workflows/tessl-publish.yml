@@ -1,0 +1,22 @@
+name: Publish to Tessl
+
+# Publishes the plugin to the Tessl registry when its manifest changes (bump "version" in .tessl-plugin/plugin.json).
+on:
+  push:
+    branches: [main]
+    paths:
+      - .tessl-plugin/plugin.json
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: tesslio/setup-tessl@v2
+        with:
+          token: ${{ secrets.TESSL_TOKEN }}
+      - run: tessl plugin publish . --workspace screenhawk
