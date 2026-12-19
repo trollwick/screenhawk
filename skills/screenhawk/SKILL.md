@@ -68,6 +68,13 @@ Fetch before you write: the code carries the layout, tokens and type that a sear
 - `get_template` and `get_component` also take `stack: "react-tailwind"`: the same render as one React and Tailwind
   v4 component, when the project uses them.
 
+Read the whole reply before you write, never only its start or a slice: the layout, states and motion are in the
+part a preview cuts off. A long reply starts with `read`, which says how. If your client saved it to a file, write each
+`files[].code` to its path with a script and read that file to its end, in line ranges; or make the same call with
+`chunk: 1`, `chunk: 2` and so on, and join the code. A long reply also leaves out its preview images:
+`want: "previews"` returns them. Tokens come as CSS; `want: "tokens"` returns the Tailwind block, the design-tokens
+JSON and the measured scales. Each of these is one call and counts no extra template or component.
+
 Then build:
 
 1. Start from the fetched HTML and CSS. Keep the section order, layout, spacing, radius, type pairing and scale,
