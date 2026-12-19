@@ -148,16 +148,17 @@ Every refusal states the limit and what the user can do now (wait, or link an ac
 - **Free** gets the whole product (code, tokens, design.md) on the Free templates, a small set across websites, web
   apps and iOS apps. Hits outside the user's plan come back `locked: true`. Choose among the other hits and never
   fetch a locked one (it is refused). Recombining works within that set: components come only from the Free
-  templates, and styles only from their families. Don't offer an upgrade or pass on an upgrade link. If the user asks why a
-  template is missing, say it isn't included in their current plan; the plans are listed at screenhawk.dev/pricing.
+  templates, and styles only from their families. If the user asks why a template is missing, say it isn't included in
+  their current plan and that plans are at screenhawk.dev/pricing. Don't add a sales pitch.
 - **Pro and Team** open every template, so parts and styles can come from the whole library, with monthly and daily
   caps on distinct templates and components.
 - A refusal that says how many seconds to wait (the per-minute burst, or the library being busy): wait that long and
   make the call once more.
 - Any other refusal (a monthly or daily cap, a locked template, an account that must link Google, GitHub or
-  Microsoft first): tell the user the limit and, for an account step, the steps the reply gives. Leave out offers to
-  buy. Don't repeat the call, and don't work around it with another account or another source. Finish with what you
-  already fetched; if you fetched nothing, build the page without Screenhawk and say so.
+  Microsoft first): tell the user the limit and that plans are at screenhawk.dev/pricing or, for an account step, the
+  steps the reply gives. Don't add a sales pitch. Don't repeat the call, and don't work around it with another account
+  or another source. Finish with what you already fetched; if you fetched nothing, build the page without Screenhawk
+  and say so.
 - Spend calls on the job in hand: a page usually takes 2 to 4 calls, a five-page site 6 to 10. Re-fetching an id you
   already fetched this month costs no template. Never list or download the library in bulk: the terms forbid it.
 - Previews are for choosing. Never put a preview image or a Screenhawk image URL in the build.
