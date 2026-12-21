@@ -9,15 +9,15 @@ for a page the way you always do, and it starts from one of our designs instead 
   against the original.
 - **One connector.** It connects Claude to the Screenhawk server at screenhawk.dev, which sends the templates.
 
-The plugin has no hooks, no scripts and no programs. It installs nothing and runs nothing on your computer.
+There is no program in the plugin, and nothing in it runs on your computer by itself.
 
 ## What it sends and saves
 
 Claude sends the Screenhawk server its search words, any description of a design you asked it to match, and the ids of
 the templates it opens. The skill does not ask for your files, and tells Claude not to send images.
 
-The first time, you sign in to Screenhawk in your browser with Google, GitHub or Microsoft. Claude keeps that sign-in; the
-plugin holds no password, key or token. Our privacy policy, linked from the listing, says what an account stores.
+The first time, you sign in to Screenhawk in your browser with Google, GitHub or Microsoft. Claude keeps that sign-in, and
+the plugin holds no sign-in details. Our privacy policy, linked from the listing, says what an account stores.
 
 ## Try it
 
@@ -28,5 +28,3 @@ Free opens a small set of templates in full. Pro and Team open every template.
 ## Pictures and video
 
 A template's pictures show an invented product. If you have none of your own, Claude asks before it generates any.
-
-This is the copy for Claude's plugin directory. The main branch of the same repository serves other coding agents.
