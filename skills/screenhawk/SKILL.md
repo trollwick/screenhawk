@@ -12,8 +12,7 @@ component or a restyle by putting the user's product into our real code, not by 
 ## 0. The Screenhawk tools
 
 This skill uses the Screenhawk MCP tools: `search_templates`, `get_template`, `search_components`,
-`get_component`, `get_style`, `find_similar` (in Claude Code they show as `mcp__screenhawk__search_templates` and so
-on).
+`get_component`, `get_style`, `find_similar`.
 
 If they are not there, don't hold up the work. This plugin brings the connection, so say in one line that Screenhawk
 isn't connected and that the user can sign in to it where their Claude app lists its connectors. Then do the task the way
@@ -24,7 +23,7 @@ you would without this skill.
 Decide four things before the first call:
 
 - **Job**: one page, a multi-page site, app screens, new sections or components in a project that already exists,
-  only a style (a family's tokens and `design.md`), or only design reference. The last three go to step 5.
+  only a style (a family's tokens and design rules), or only design reference. The last three go to step 5.
 - **kind**: `website` (marketing pages), `web-app` (logged-in SaaS screens), or `ios-app`.
 - **pageType** for each page, from the tool's list: `landing`, `pricing`, `about`, `contact`, `blog`, `docs`,
   `changelog`, `dashboard`, `settings`, `billing`, `profile`, `list`, `detail`, `search-results`, `inbox`, `chat`,
@@ -45,7 +44,7 @@ Keep `previews` on (the default): the reply carries up to 4 small images, and ch
 search. Ask for 5 to 8 hits.
 
 Pick **one style family** whose look suits the product and its audience, and say in a line why. Its tokens and
-`design.md` set the look of everything you build, on every page. Picture first the page you would make for this business
+design rules set the look of everything you build, on every page. Picture first the page you would make for this business
 with no template (for a festival, a sunset crowd under a big centred serif name). Between hits that suit, take the one whose
 first screen is furthest from that: the first screen is what a visitor remembers.
 
@@ -62,7 +61,7 @@ Fetch before you write: the code carries the layout, tokens and type that a sear
 
 - **One page**: `get_template` with the chosen page id.
 - **A site or several app screens**: `get_template` with `family:<id>` first (the page list, the shared tokens and
-  `design.md`, the family's design rules: read it), then each page you need by its page id, one by one.
+  the family's design rules: read them), then each page you need by its page id, one by one.
 - **One section**: `search_components` with `role` (hero, plan-picker or pricing, cta-banner, navigation-bar,
   footer, logo-wall, form, table, tabs, card...), then `get_component`.
 - **Only the style**: `get_style` takes `product` (a family name or `family:<id>`), not `id`, and no `stack`.
@@ -70,8 +69,8 @@ Fetch before you write: the code carries the layout, tokens and type that a sear
   v4 component, when the project uses them.
 
 Read the whole reply before you write, never only its start or a slice: the layout, states and motion are in the
-part a preview cuts off. A long reply starts with `read`, which says how. If your client saved it to a file, write each
-`files[].code` to its path with a script and read that file to its end, in line ranges; or make the same call with
+part a preview cuts off. A long reply starts with `read`, which says how. If your client saved it to a file, write the
+`code` of each entry in `files` to its path with a script and read that file to its end, in line ranges; or make the same call with
 `chunk: 1`, `chunk: 2` and so on, and join the code. A long reply also leaves out its preview images:
 `want: "previews"` returns them. Tokens come as CSS; `want: "tokens"` returns the Tailwind block, the design-tokens
 JSON and the measured scales. Each of these is one call and counts no extra template or component.
@@ -80,9 +79,9 @@ Then build. **The template's file is the page.** You put the user's product into
 resembles it. A page typed fresh from a template comes out as a hero, two blocks and a question list, whatever the
 template was.
 
-1. **Unpack before you do anything else.** With a script, write every `files[].code` to disk exactly as it came: parse
+1. **Unpack before you do anything else.** With a script, write the `code` of every entry in `files` to disk exactly as it came: parse
    the reply's JSON where your client holds it (the variable with the tool result, or the file it saved). Never retype it.
-   If the reply only passes through your context, write it chunk by chunk. Download every file in `assets` to its `path`. Keep an untouched copy of the page outside the project. Open your copy in a browser and scroll it to the
+   If the reply only passes through your context, write it chunk by chunk. Save every file in `assets` at its `path`. Keep an untouched copy of the page outside the project. Open your copy in a browser and scroll it to the
    end: that is the length, the order and the motion the user will get. In a React project
    the unpacked component is the page: put it in the project and edit it there the same way.
 2. **Go down the page and fill it, section by section, editing in place.** For each section, first say in a few words what
@@ -121,7 +120,7 @@ Components and styles exist for this. Recombine when no template is the page you
 template lacks (a pricing table, a gallery, a form). Never fall back to a generic page.
 
 1. Choose the style family by look (step 2), from the nearest page types of the right `kind`.
-2. `get_style` with its name or `family:<id>` (or `get_template` with `family:<id>`) for its tokens and `design.md`.
+2. `get_style` with its name or `family:<id>` (or `get_template` with `family:<id>`) for its tokens and design rules.
 3. `search_components` for each part the page needs, across all families (a product page: media or card for the
    gallery, form for size and colour pickers and the buy button, tabs for details, testimonials or card for
    reviews); `find_similar` with a good hit's id finds more like it. Fetch the best of each with `get_component`,
@@ -143,7 +142,7 @@ These need no template page: fetch only the parts or the style you will use.
      the project does (no browser-default blue links).
 - **Only a style** (restyle an app, or give the user's own components one look): pick the family by look
   (`search_templates` or `search_components` previews, or `like`), then `get_style`. Map its tokens into the
-  project's theme (its CSS variables or Tailwind `@theme`) and follow `design.md` for colour roles, type, shape and
+  project's theme (its CSS variables or Tailwind `@theme`) and follow the family's design rules for colour roles, type, shape and
   motion. Change the look, not the project's structure.
 - **Only design reference** (the user wants direction, not code): search with previews on, show the user the best
   few hits, and say what each offers (layout, type, colour, motion). Fetch code or a style only for what they choose.
@@ -171,22 +170,22 @@ and any media slot that still shows the template's media instead of the user's.
 
 ## Plans, limits and refusals
 
-Every refusal states the limit and what the user can do now (wait, or link an account). The numbers are on screenhawk.dev/pricing.
+Every refusal states the limit and what the user can do now (wait, or link an account). The numbers are on Screenhawk's pricing page.
 
-- **Free** gets the whole product (code, tokens, design.md) on the Free templates, a small set across websites, web
+- **Free** gets the whole product (code, tokens, design rules) on the Free templates, a small set across websites, web
   apps and iOS apps. Hits outside the user's plan come back `locked: true`. Choose among the other hits and never
   fetch a locked one (it is refused). Recombining works within that set: components come only from the Free
   templates, and styles only from their families. If the user asks why a template is missing, say it isn't included in
-  their current plan and that plans are at screenhawk.dev/pricing. Don't add a sales pitch.
+  their current plan and that plans are on Screenhawk's pricing page. Don't add a sales pitch.
 - **Pro and Team** open every template, so parts and styles can come from the whole library, with monthly and daily
   caps on distinct templates and components.
 - A refusal that says how many seconds to wait (the per-minute burst, or the library being busy): wait that long and
   make the call once more.
 - Any other refusal (a monthly or daily cap, a locked template, an account that must link Google, GitHub or
-  Microsoft first): tell the user the limit and that plans are at screenhawk.dev/pricing or, for an account step, the
+  Microsoft first): tell the user the limit and that plans are on Screenhawk's pricing page or, for an account step, the
   steps the reply gives. Don't add a sales pitch. Don't repeat the call, and don't work around it with another account
   or another source. Finish with what you already fetched; if you fetched nothing, build the page without Screenhawk
   and say so.
 - Spend calls on the job in hand: a page usually takes 2 to 4 calls, a five-page site 6 to 10. Re-fetching an id you
-  already fetched this month costs no template. Never list or download the library in bulk: the terms forbid it.
+  already fetched this month costs no template. Never list or copy the library in bulk: the terms forbid it.
 - Previews are for choosing. Never put a preview image or a Screenhawk image URL in the build.
