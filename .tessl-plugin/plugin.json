@@ -1,8 +1,0 @@
-{
-  "name": "screenhawk/screenhawk",
-  "version": "0.1.7",
-  "description": "Templates as code, so your agent's pages don't look the same",
-  "private": false,
-  "skills": "./skills/",
-  "mcpServers": ".mcp.json"
-}
