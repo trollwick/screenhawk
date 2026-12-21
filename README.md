@@ -38,6 +38,8 @@ Your first call opens Screenhawk in the browser to sign in. See [plans and limit
 ## What is here
 
 - `skills/screenhawk/` the skill (`SKILL.md`, `references/connect.md`, `agents/openai.yaml` for Codex).
+- `skills/screenhawk-to-figma/` puts a Screenhawk page on the Figma canvas as editable layers. It also needs Figma's MCP
+  (`https://mcp.figma.com/mcp`); tested with Claude Code.
 - `.mcp.json` the MCP for Claude Code and Codex plugin installs; `mcp_config.json` for Antigravity CLI;
   `gemini-extension.json` for older Gemini CLI installs.
 - `.claude-plugin/` (plugin and marketplace manifests), `.codex-plugin/` (plugin manifest), `.agents/plugins/` (Codex
