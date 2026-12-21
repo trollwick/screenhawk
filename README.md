@@ -1,44 +1,32 @@
-# Screenhawk skill and plugin
+# Screenhawk
 
-[Screenhawk](https://screenhawk.dev/) is a design template library by Trollwick AS.
-This plugin lets your coding agent fetch a template as code through MCP and adapt it to your project.
+Screenhawk is a library of designed templates by Trollwick AS: websites, web apps and iOS app screens, as code. Ask Claude
+for a page the way you always do, and it starts from one of our designs instead of a guess.
 
-## Build a magazine dashboard
+## What the plugin holds
 
-[Compare the two Codex builds and open the matching task page](https://screenhawk.dev/demo).
-The dashboard template is Free. The matching task template requires Pro or Team.
+- **One skill.** It tells Claude how to choose a template, put your product into its files and check the finished page
+  against the original.
+- **One connector.** It connects Claude to the Screenhawk server at screenhawk.dev, which sends the templates.
 
-[Set up Codex](https://screenhawk.dev/setup/codex) or [Claude Code](https://screenhawk.dev/setup/claude-code).
-Sign in with Google, GitHub or Microsoft for Free access, then try this prompt.
+The plugin has no hooks, no scripts and no programs. It installs nothing and runs nothing on your computer.
 
-> Build a responsive HTML dashboard for June at Harbor Press. Show her tasks due today, including Proof the cover, and the Autumn issue project. Use Screenhawk’s muster/home template. Keep its layout and styling.
+## What it sends and saves
 
-## Install
+Claude sends the Screenhawk server its search words, any description of a design you asked it to match, and the ids of
+the templates it opens. The skill does not ask for your files, and tells Claude not to send images.
 
-Claude Code:
+The first time, you sign in to Screenhawk in your browser with Google, GitHub or Microsoft. Claude keeps that sign-in; the
+plugin holds no password, key or token. Our privacy policy, linked from the listing, says what an account stores.
 
-```text
-/plugin marketplace add trollwick/screenhawk
-/plugin install screenhawk@screenhawk
-```
+## Try it
 
-Codex: `codex plugin marketplace add trollwick/screenhawk`, then `codex plugin add screenhawk@screenhawk`.
+> Build a landing page for Tidewell, an app that reminds you to water your plants. Use Screenhawk.
 
-Antigravity CLI: `agy plugin install https://github.com/trollwick/screenhawk`.
+Free opens a small set of templates in full. Pro and Team open every template.
 
-The skill alone, for a client that already has the MCP (any client that reads `SKILL.md` folders):
-`npx skills add https://github.com/trollwick/screenhawk --skill screenhawk`.
+## Pictures and video
 
-The MCP alone, in any client: [skills/screenhawk/references/connect.md](skills/screenhawk/references/connect.md).
+A template's pictures show an invented product. If you have none of your own, Claude asks before it generates any.
 
-Your first call opens Screenhawk in the browser to sign in. See [plans and limits](https://screenhawk.dev/pricing).
-
-## What is here
-
-- `skills/screenhawk/` the skill (`SKILL.md`, `references/connect.md`).
-- `.mcp.json` the MCP connection to screenhawk.dev, which serves the templates.
-- `.claude-plugin/` the plugin manifest.
-
-This branch is the copy for Claude's plugin directory. `main` also holds the manifests for other clients.
-
-No manifest holds a token: each client signs in over OAuth on first use.
+This is the copy for Claude's plugin directory. The main branch of the same repository serves other coding agents.
