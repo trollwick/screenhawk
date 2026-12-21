@@ -5,8 +5,6 @@ This plugin lets your coding agent fetch a template as code through MCP and adap
 
 ## Build a magazine dashboard
 
-![June’s Harbor Press dashboard with today’s tasks and the Autumn issue project](https://screenhawk.dev/demo/home.webp)
-
 [Compare the two Codex builds and open the matching task page](https://screenhawk.dev/demo).
 The dashboard template is Free. The matching task template requires Pro or Team.
 
@@ -37,10 +35,10 @@ Your first call opens Screenhawk in the browser to sign in. See [plans and limit
 
 ## What is here
 
-- `skills/screenhawk/` the skill (`SKILL.md`, `references/connect.md`, `agents/openai.yaml` for Codex).
-- `.mcp.json` the MCP for Claude Code and Codex plugin installs; `mcp_config.json` for Antigravity CLI;
-  `gemini-extension.json` for older Gemini CLI installs.
-- `.claude-plugin/` (plugin and marketplace manifests), `.codex-plugin/` (plugin manifest), `.agents/plugins/` (Codex
-  marketplace), `.cursor-plugin/` (Grok Build) and `.antigravity-plugin/` (Antigravity CLI).
+- `skills/screenhawk/` the skill (`SKILL.md`, `references/connect.md`).
+- `.mcp.json` the MCP connection to screenhawk.dev, which serves the templates.
+- `.claude-plugin/` the plugin manifest.
+
+This branch is the copy for Claude's plugin directory. `main` also holds the manifests for other clients.
 
 No manifest holds a token: each client signs in over OAuth on first use.
