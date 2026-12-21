@@ -15,9 +15,9 @@ This skill uses the Screenhawk MCP tools: `search_templates`, `get_template`, `s
 `get_component`, `get_style`, `find_similar` (in Claude Code they show as `mcp__screenhawk__search_templates` and so
 on).
 
-If they are not there, don't hold up the work. Say in one line that the Screenhawk MCP isn't connected, and that
-[references/connect.md](references/connect.md) has the setup line for the user's client if they want it. Then do the task
-the way you would without this skill.
+If they are not there, don't hold up the work. This plugin brings the connection, so say in one line that Screenhawk
+isn't connected and that the user can sign in to it where their Claude app lists its connectors. Then do the task the way
+you would without this skill.
 
 ## 1. Read the brief
 
