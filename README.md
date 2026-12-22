@@ -16,7 +16,7 @@ There is no program in the plugin, and nothing in it runs on your computer by it
 Claude sends the Screenhawk server its search words, any description of a design you asked it to match, and the ids of
 the templates it opens. The skill does not ask for your files, and tells Claude not to send images.
 
-The first time, you sign in to Screenhawk in your browser with Google, GitHub or Microsoft. Claude keeps that sign-in, and
+The first time, you sign in to Screenhawk in your browser with an email code, Google, GitHub or Microsoft. Claude keeps that sign-in, and
 the plugin holds no sign-in details. Our privacy policy, linked from the listing, says what an account stores.
 
 ## Try it
