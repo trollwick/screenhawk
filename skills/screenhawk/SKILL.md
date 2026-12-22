@@ -182,9 +182,8 @@ Every refusal states the limit and what the user can do now (wait, or link an ac
   caps on distinct templates and components.
 - A refusal that says how many seconds to wait (the per-minute burst, or the library being busy): wait that long and
   make the call once more.
-- Any other refusal (a monthly or daily cap, a locked template, an account that must link Google, GitHub or
-  Microsoft first): tell the user the limit and that plans are at screenhawk.dev/pricing or, for an account step, the
-  steps the reply gives. Don't add a sales pitch. Don't repeat the call, and don't work around it with another account
+- Any other refusal (a monthly or daily cap, a locked template): tell the user the limit and that plans are at
+  screenhawk.dev/pricing or, for an account step, the steps the reply gives. Don't add a sales pitch. Don't repeat the call, and don't work around it with another account
   or another source. Finish with what you already fetched; if you fetched nothing, build the page without Screenhawk
   and say so.
 - Spend calls on the job in hand: a page usually takes 2 to 4 calls, a five-page site 6 to 10. Re-fetching an id you
