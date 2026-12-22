@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.screenhawk/screenhawk",
   "title": "Screenhawk",
-  "description": "Templates as code, so your agent's pages don't look the same",
-  "version": "0.1.0",
+  "description": "Website, landing page and app design templates, so your agent's pages don't look the same",
+  "version": "0.1.1",
   "websiteUrl": "https://screenhawk.dev",
   "repository": {
     "url": "https://github.com/trollwick/screenhawk",
